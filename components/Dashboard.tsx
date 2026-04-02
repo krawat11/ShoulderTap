@@ -1,7 +1,8 @@
 "use client";
 
 import { useState, useEffect, useRef, useCallback } from "react";
-import { signOut, type Session } from "next-auth/react";
+import { signOut } from "next-auth/react";
+import type { Session } from "next-auth";
 import { Icons as I } from "./Icons";
 import { INDUSTRIES, ROLES_LIST, COUNTRIES, SIZES, formatDate } from "./constants";
 import { useApi, apiPost, apiPut, apiDelete, apiUpload } from "./hooks";
